@@ -22,3 +22,9 @@ __pycache__/
 *.pem
 credentials.json
 **/_cache/all_papers.json
+
+# Large/generated datasets live on Hugging Face, not GitHub
+iclr-2025-dataset/
+neurips-2025-dataset-v2/
+evals/data/
+hf_dataset_export/
